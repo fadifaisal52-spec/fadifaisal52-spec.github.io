@@ -1,0 +1,1 @@
+import e from"./CustomerDeposits-B2eUj-ce.js";var t=e;export{t as component};

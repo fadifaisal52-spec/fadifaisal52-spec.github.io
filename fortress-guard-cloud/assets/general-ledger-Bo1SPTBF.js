@@ -1,1 +1,0 @@
-import e from"./GeneralLedger-CcG-M4Uq.js";var t=e;export{t as component};

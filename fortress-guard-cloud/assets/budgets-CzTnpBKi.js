@@ -1,1 +1,0 @@
-import{t as e}from"./Budgets-DSB6rhpH.js";var t=e;export{t as component};

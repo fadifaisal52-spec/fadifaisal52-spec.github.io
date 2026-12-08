@@ -1,0 +1,1 @@
+import{t as e}from"./ContractsHub-DHPyB5u_.js";var t=e;export{t as component};

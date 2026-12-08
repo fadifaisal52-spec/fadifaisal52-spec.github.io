@@ -1,0 +1,1 @@
+import{t as e}from"./Cheques-CKf10ltj.js";var t=e;export{t as component};

@@ -1,0 +1,1 @@
+import{t as e}from"./PaymentMethodsConfig-BPG_G102.js";var t=e;export{t as component};
