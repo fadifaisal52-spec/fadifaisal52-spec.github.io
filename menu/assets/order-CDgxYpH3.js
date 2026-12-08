@@ -1,1 +1,0 @@
-import{t as e}from"./menu-Be0r5g8D.js";var t=e;export{t as component};

@@ -1,1 +1,0 @@
-import e from"./CustomerStatements-BKplp4bh.js";var t=e;export{t as component};

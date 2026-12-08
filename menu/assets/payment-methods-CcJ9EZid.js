@@ -1,1 +1,0 @@
-import{t as e}from"./PaymentMethodsConfig-BRV1TfqF.js";var t=e;export{t as component};

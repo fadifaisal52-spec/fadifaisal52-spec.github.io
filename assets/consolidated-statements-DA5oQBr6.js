@@ -1,0 +1,1 @@
+import e from"./ConsolidatedStatements-BDzxH9F-.js";var t=e;export{t as component};

@@ -1,1 +1,0 @@
-import e from"./FinancialRatios-DFLuXPU1.js";var t=e;export{t as component};
