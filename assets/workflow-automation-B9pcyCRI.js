@@ -1,1 +1,0 @@
-import{t as e}from"./WorkflowAutomation-gV8mtZwK.js";var t=e;export{t as component};

@@ -1,0 +1,1 @@
+import e from"./CustomerStatements-DAWp0ASq.js";var t=e;export{t as component};

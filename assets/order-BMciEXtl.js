@@ -1,0 +1,1 @@
+import{t as e}from"./menu-D4Rd5lfo.js";var t=e;export{t as component};

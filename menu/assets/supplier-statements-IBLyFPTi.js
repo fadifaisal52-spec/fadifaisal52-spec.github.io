@@ -1,1 +1,0 @@
-import e from"./SupplierStatements-BYpcy-So.js";var t=e;export{t as component};

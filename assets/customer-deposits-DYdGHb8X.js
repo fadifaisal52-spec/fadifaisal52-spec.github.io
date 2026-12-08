@@ -1,0 +1,1 @@
+import e from"./CustomerDeposits-DPWs598I.js";var t=e;export{t as component};

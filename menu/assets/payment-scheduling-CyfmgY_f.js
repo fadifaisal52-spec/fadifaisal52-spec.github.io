@@ -1,1 +1,0 @@
-import{t as e}from"./PaymentScheduling-CA3_fztz.js";var t=e;export{t as component};
