@@ -1,0 +1,1 @@
+import e from"./GeneralLedger-DySesC34.js";var t=e;export{t as component};
