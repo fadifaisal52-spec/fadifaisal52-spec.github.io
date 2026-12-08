@@ -1,1 +1,0 @@
-import{t as e}from"./PaymentLinks-C_SKCKbi.js";var t=e;export{t as component};

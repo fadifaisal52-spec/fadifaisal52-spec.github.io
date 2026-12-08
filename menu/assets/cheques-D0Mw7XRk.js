@@ -1,1 +1,0 @@
-import{t as e}from"./Cheques-KFPM7BtY.js";var t=e;export{t as component};

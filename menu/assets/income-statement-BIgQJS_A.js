@@ -1,1 +1,0 @@
-import e from"./IncomeStatement-0ws08wSx.js";var t=e;export{t as component};
