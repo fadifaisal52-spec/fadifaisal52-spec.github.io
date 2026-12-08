@@ -1,0 +1,1 @@
+import e from"./GeneralLedger-BrhosfC-.js";var t=e;export{t as component};

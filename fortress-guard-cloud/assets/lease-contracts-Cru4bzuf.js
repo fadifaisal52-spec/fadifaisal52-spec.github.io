@@ -1,1 +1,0 @@
-import{t as e}from"./LeaseContracts-C7-7-QOD.js";var t=e;export{t as component};

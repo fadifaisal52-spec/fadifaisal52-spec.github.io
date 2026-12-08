@@ -1,0 +1,1 @@
+import e from"./FinancialRatios-COXSG3t8.js";var t=e;export{t as component};

@@ -1,1 +1,0 @@
-import{t as e}from"./Cheques-PcYgr_go.js";var t=e;export{t as component};

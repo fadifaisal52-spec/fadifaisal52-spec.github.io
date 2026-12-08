@@ -1,0 +1,1 @@
+import{t as e}from"./Cheques-CA2_Pcii.js";var t=e;export{t as component};

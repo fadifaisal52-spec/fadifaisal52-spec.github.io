@@ -1,0 +1,1 @@
+import e from"./GeneralLedger-BKI_Zyqg.js";var t=e;export{t as component};
