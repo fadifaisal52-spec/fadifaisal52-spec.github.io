@@ -1,1 +1,0 @@
-import e from"./FinancialRatios-ef0DweQR.js";var t=e;export{t as component};

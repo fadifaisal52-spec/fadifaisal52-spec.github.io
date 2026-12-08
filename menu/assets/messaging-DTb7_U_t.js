@@ -1,0 +1,1 @@
+import{w as e}from"./index-BA85IARW.js";import{i as t}from"./Messaging-DzGETxNI.js";var n=e(),r=()=>(0,n.jsx)(t,{});export{r as component};

@@ -1,0 +1,1 @@
+import e from"./BalanceSheet--vnCPAvR.js";var t=e;export{t as component};

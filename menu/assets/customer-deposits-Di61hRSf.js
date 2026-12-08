@@ -1,0 +1,1 @@
+import e from"./CustomerDeposits-DOa-Vhtt.js";var t=e;export{t as component};

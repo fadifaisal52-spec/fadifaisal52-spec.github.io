@@ -1,0 +1,1 @@
+import e from"./Payroll-SRlZLuMy.js";var t=e;export{t as component};

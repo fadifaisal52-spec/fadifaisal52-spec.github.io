@@ -1,0 +1,1 @@
+import e from"./CustomerDeposits-CkL_wlsP.js";var t=e;export{t as component};

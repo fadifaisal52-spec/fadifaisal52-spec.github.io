@@ -1,0 +1,1 @@
+import e from"./SupplierStatements-DQpoDolr.js";var t=e;export{t as component};

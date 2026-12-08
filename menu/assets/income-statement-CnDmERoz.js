@@ -1,0 +1,1 @@
+import e from"./IncomeStatement-CShypT_I.js";var t=e;export{t as component};
