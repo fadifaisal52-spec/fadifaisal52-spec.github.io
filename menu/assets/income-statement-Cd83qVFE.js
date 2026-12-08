@@ -1,0 +1,1 @@
+import e from"./IncomeStatement-BTCTG5-F.js";var t=e;export{t as component};

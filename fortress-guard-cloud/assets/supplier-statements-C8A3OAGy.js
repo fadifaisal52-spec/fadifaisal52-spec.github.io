@@ -1,1 +1,0 @@
-import e from"./SupplierStatements-Cyidif38.js";var t=e;export{t as component};

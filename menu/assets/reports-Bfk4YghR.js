@@ -1,0 +1,1 @@
+import{t as e}from"./Reports-CKxank_B.js";var t=e;export{t as component};
