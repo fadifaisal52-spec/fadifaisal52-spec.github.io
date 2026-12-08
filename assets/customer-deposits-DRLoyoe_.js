@@ -1,0 +1,1 @@
+import e from"./CustomerDeposits-DRy054Mx.js";var t=e;export{t as component};

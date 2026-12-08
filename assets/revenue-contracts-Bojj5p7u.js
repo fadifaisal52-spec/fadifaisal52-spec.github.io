@@ -1,1 +1,0 @@
-import{t as e}from"./RevenueContracts-CCqe-5ya.js";var t=e;export{t as component};

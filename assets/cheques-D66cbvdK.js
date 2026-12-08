@@ -1,0 +1,1 @@
+import{t as e}from"./Cheques-i3sdIOiM.js";var t=e;export{t as component};
