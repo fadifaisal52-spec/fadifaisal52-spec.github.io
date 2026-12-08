@@ -1,1 +1,0 @@
-import e from"./FinancialRatios-DKPtc9e8.js";var t=e;export{t as component};

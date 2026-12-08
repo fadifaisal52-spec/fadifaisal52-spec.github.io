@@ -1,0 +1,1 @@
+import e from"./CustomerStatements-k-UHD-3P.js";var t=e;export{t as component};

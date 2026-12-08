@@ -1,0 +1,1 @@
+import e from"./Payroll-Cl3KC_jB.js";var t=e;export{t as component};

@@ -1,0 +1,1 @@
+import e from"./GeneralLedger-CYcDOpUe.js";var t=e;export{t as component};

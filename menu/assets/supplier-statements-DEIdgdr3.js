@@ -1,0 +1,1 @@
+import e from"./SupplierStatements-Nes7oLTS.js";var t=e;export{t as component};

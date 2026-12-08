@@ -1,0 +1,1 @@
+import{t as e}from"./LeaseContracts-B0loI6nV.js";var t=e;export{t as component};

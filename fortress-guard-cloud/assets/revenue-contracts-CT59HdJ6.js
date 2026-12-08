@@ -1,0 +1,1 @@
+import{t as e}from"./RevenueContracts-Cg5G0LSt.js";var t=e;export{t as component};
