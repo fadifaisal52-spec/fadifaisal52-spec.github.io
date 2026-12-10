@@ -1,0 +1,1 @@
+function e(e){let t=Number(e);return Number.isFinite(t)&&t>0?t:0}function t(t,n){let r=e(n);if(r===0)return!1;let i=Number(t);return Number.isFinite(i)&&i>r}function n(e){return e?(typeof e==`string`?[e]:[String(e.message??``),String(e.details??``),String(e.hint??``),String(e.code??``)]).some(e=>/over_salary/i.test(e)):!1}export{n,t};

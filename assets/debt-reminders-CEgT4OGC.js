@@ -1,0 +1,1 @@
+import e from"./DebtReminders-BIZzNdeR.js";var t=e;export{t as component};

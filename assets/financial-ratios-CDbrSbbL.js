@@ -1,0 +1,1 @@
+import e from"./FinancialRatios-JEds_Fam.js";var t=e;export{t as component};
