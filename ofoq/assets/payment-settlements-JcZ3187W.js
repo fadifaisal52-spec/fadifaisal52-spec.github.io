@@ -1,1 +1,0 @@
-import{t as e}from"./PaymentSettlements-DoNM3ro8.js";var t=e;export{t as component};

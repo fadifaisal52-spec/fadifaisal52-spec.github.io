@@ -1,1 +1,0 @@
-import{t as e}from"./RevenueContracts-Bich9hyl.js";var t=e;export{t as component};

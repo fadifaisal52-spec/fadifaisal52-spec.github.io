@@ -1,0 +1,1 @@
+import{t as e}from"./LeaseContracts-pypK5dz0.js";var t=e;export{t as component};

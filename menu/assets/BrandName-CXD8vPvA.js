@@ -1,1 +1,0 @@
-import{t as e}from"./BrandMark-DTUrfQZ6.js";import{n as t}from"./brand-C_6A2oJ1.js";import{w as n}from"./index-D_KedD6F.js";var r=n();function i({name:n,height:i=32,className:a}){let o=t(n);return o===`أفق`?(0,r.jsx)(e,{variant:`lockup`,size:i,decorative:!0,className:[`block`,a].filter(Boolean).join(` `)}):(0,r.jsx)(r.Fragment,{children:o})}export{i as t};

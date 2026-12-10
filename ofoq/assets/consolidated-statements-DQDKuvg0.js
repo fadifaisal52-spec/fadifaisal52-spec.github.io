@@ -1,1 +1,0 @@
-import e from"./ConsolidatedStatements-CSPNM_IY.js";var t=e;export{t as component};
