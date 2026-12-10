@@ -1,0 +1,1 @@
+import{t as e}from"./PaymentLinks-DNAmg9EN.js";var t=e;export{t as component};

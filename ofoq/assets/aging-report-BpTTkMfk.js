@@ -1,0 +1,1 @@
+import e from"./AgingReport-a8Sst6fq.js";var t=e;export{t as component};

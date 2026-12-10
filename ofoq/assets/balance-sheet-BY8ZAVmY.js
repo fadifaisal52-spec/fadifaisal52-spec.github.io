@@ -1,0 +1,1 @@
+import e from"./BalanceSheet-DrB_Xs2b.js";var t=e;export{t as component};

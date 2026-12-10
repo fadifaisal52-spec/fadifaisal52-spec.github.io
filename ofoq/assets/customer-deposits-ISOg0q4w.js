@@ -1,1 +1,0 @@
-import e from"./CustomerDeposits-CwsoUMNG.js";var t=e;export{t as component};

@@ -1,1 +1,0 @@
-import e from"./GeneralLedger-B36Mikze.js";var t=e;export{t as component};

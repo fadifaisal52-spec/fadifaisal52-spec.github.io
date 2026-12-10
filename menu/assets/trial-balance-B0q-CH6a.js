@@ -1,0 +1,1 @@
+import e from"./TrialBalance-CG2G-Lkz.js";var t=e;export{t as component};

@@ -1,0 +1,1 @@
+import e from"./FinancialRatios-Jls0BPTi.js";var t=e;export{t as component};
