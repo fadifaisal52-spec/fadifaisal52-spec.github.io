@@ -1,0 +1,1 @@
+import e from"./ConsolidatedStatements-BtV6QSRt.js";var t=e;export{t as component};

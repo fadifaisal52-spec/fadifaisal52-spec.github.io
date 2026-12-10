@@ -1,0 +1,1 @@
+import e from"./DebtReminders-COPNtse-.js";var t=e;export{t as component};

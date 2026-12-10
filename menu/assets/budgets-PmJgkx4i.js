@@ -1,0 +1,1 @@
+import{t as e}from"./Budgets-COfyyKeb.js";var t=e;export{t as component};

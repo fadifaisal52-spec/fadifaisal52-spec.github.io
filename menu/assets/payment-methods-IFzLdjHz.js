@@ -1,0 +1,1 @@
+import{t as e}from"./PaymentMethodsConfig-Dx4SDcv7.js";var t=e;export{t as component};

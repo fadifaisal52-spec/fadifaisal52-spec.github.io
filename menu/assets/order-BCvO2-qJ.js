@@ -1,0 +1,1 @@
+import{t as e}from"./menu-Kg382Lxe.js";var t=e;export{t as component};
