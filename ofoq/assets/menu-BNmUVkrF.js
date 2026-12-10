@@ -1,0 +1,1 @@
+import{t as e}from"./menu-DNNy4ad2.js";var t=e;export{t as component};

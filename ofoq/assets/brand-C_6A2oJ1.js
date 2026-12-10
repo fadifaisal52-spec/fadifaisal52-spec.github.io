@@ -1,0 +1,1 @@
+var e=`أفق`,t=new Set([`شامل`,`نظام شامل`,`shamel`,`shamel system`]);function n(n,r=e){let i=String(n??``).trim();return!i||t.has(i.toLowerCase())?r:i}export{n,e as t};

@@ -1,1 +1,0 @@
-import e from"./GeneralLedger-MS6lES9Z.js";var t=e;export{t as component};

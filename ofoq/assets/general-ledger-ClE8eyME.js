@@ -1,0 +1,1 @@
+import e from"./GeneralLedger-Dwc2P-M-.js";var t=e;export{t as component};

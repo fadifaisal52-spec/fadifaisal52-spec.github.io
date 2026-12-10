@@ -1,0 +1,1 @@
+import e from"./ConsolidatedStatements-BLQ4ohn1.js";var t=e;export{t as component};

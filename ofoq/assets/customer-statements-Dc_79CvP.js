@@ -1,0 +1,1 @@
+import e from"./CustomerStatements-CHLi1dlr.js";var t=e;export{t as component};

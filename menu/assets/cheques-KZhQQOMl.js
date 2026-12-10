@@ -1,1 +1,0 @@
-import{t as e}from"./Cheques-D20m4EjG.js";var t=e;export{t as component};
