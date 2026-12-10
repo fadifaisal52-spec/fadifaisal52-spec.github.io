@@ -1,0 +1,1 @@
+import{t as e}from"./Invoices-CIrDVTiK.js";var t=e;export{t as component};

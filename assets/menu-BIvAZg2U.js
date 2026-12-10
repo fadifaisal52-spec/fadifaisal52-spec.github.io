@@ -1,0 +1,1 @@
+import{t as e}from"./menu-Dr8RtxvS.js";var t=e;export{t as component};

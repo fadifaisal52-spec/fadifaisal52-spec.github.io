@@ -1,1 +1,0 @@
-import{t as e}from"./Budgets-CRC0IsLz.js";var t=e;export{t as component};
