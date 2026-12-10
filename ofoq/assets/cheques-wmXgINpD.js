@@ -1,0 +1,1 @@
+import{t as e}from"./Cheques-CuJ_d7vN.js";var t=e;export{t as component};

@@ -1,11 +1,12 @@
 /* Ofuq PWA service worker */
-const CACHE_NAME = 'ofuq-d3ecc5145dda';
+const CACHE_NAME = 'ofuq-5df7059b6883';
 // App shell: base + key entry shells (login/offline) so cold offline launch works.
 const base = new URL('.', self.location.href).href;
 const PRECACHE_URLS = [
   base, base + 'offline', base + 'login', base + 'manifest.json',
-  base + 'manifest-menu.json', base + 'icon-192.png', base + 'icon-512.png',
-  base + 'favicon.ico', base + 'apple-touch-icon.png', base + 'precache-manifest.json',
+  base + 'manifest-menu.json', base + 'icon-192.png', base + 'icon-512.png', base + 'icon-maskable-512.png',
+  base + 'favicon.ico', base + 'apple-touch-icon.png', base + 'brand/aq-tile.png', base + 'brand/aq-logo-full.png',
+  base + 'precache-manifest.json',
 ];
 
 /* ---- Precaching the built bundles (the fix for "offline can't navigate") ----

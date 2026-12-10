@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="AQ — نظام أفق">
+  <title>AQ — نظام أفق</title>
+  <defs>
+    <radialGradient id="aqf-tile" gradientUnits="userSpaceOnUse" cx="256" cy="196" r="380">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.62" stop-color="#F7FAFC"/>
+      <stop offset="1" stop-color="#E9F1F6"/>
+    </radialGradient>
+    <linearGradient id="aqf-a" gradientUnits="userSpaceOnUse" x1="104" y1="120" x2="252" y2="392">
+      <stop offset="0" stop-color="#27AAE3"/>
+      <stop offset="0.48" stop-color="#1381B4"/>
+      <stop offset="1" stop-color="#1E4A75"/>
+    </linearGradient>
+    <linearGradient id="aqf-adark" gradientUnits="userSpaceOnUse" x1="208" y1="124" x2="272" y2="300">
+      <stop offset="0" stop-color="#1B385D"/>
+      <stop offset="1" stop-color="#122A47"/>
+    </linearGradient>
+    <linearGradient id="aqf-q" gradientUnits="userSpaceOnUse" x1="262" y1="168" x2="438" y2="348">
+      <stop offset="0" stop-color="#2BB3E8"/>
+      <stop offset="0.45" stop-color="#1381B4"/>
+      <stop offset="1" stop-color="#1B385D"/>
+    </linearGradient>
+    <linearGradient id="aqf-swoosh" gradientUnits="userSpaceOnUse" x1="84" y1="404" x2="418" y2="258">
+      <stop offset="0" stop-color="#16324F"/>
+      <stop offset="0.52" stop-color="#1C6FA8"/>
+      <stop offset="1" stop-color="#25A9E0"/>
+    </linearGradient>
+    <linearGradient id="aqf-gold" gradientUnits="userSpaceOnUse" x1="120" y1="380" x2="430" y2="170">
+      <stop offset="0" stop-color="#A98A3F"/>
+      <stop offset="0.5" stop-color="#CEAF54"/>
+      <stop offset="1" stop-color="#E5C96B"/>
+    </linearGradient>
+    <linearGradient id="aqf-tail" gradientUnits="userSpaceOnUse" x1="388" y1="320" x2="464" y2="390">
+      <stop offset="0" stop-color="#1C5580"/>
+      <stop offset="1" stop-color="#122A47"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Full-bleed square: the monogram stays inside the maskable safe zone -->
+  <rect width="512" height="512" fill="url(#aqf-tile)"/>
+
+  <g transform="translate(256 266) scale(0.78) translate(-256 -272)">
+    <!-- A — ribbon Λ: bright left leg, dark folded right leg, gold pinstripe -->
+    <path d="M98 388 L188 124 L228 124 L272 296 L238 296 L208 216 L150 388 Z" fill="url(#aqf-a)"/>
+    <path d="M214 124 L228 124 L272 296 L238 296 L208 216 Z" fill="url(#aqf-adark)"/>
+    <path d="M115 374 L191 132 L197 132 L125 374 Z" fill="url(#aqf-gold)" opacity="0.8"/>
+
+    <!-- Q tail — a wave crest flicking out of the bowl's lower right -->
+    <path d="M392 314 C428 328 456 352 468 380 C472 391 460 400 448 393 C422 378 400 356 390 336 C385 325 386 317 392 314 Z" fill="url(#aqf-tail)"/>
+
+    <!-- Q bowl -->
+    <circle cx="348" cy="258" r="88" fill="none" stroke="url(#aqf-q)" stroke-width="44"/>
+    <!-- gold hairline riding the outer edge of the bowl -->
+    <path d="M413 165 A114 114 0 1 1 255 323" fill="none" stroke="url(#aqf-gold)" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- gold under-swoosh hugging the blue sweep, tip ending inside the bowl -->
+    <path d="M110 408 C140 418 165 410 205 372 C260 322 330 292 400 282 C320 312 245 352 195 398 C170 420 135 424 110 408 Z" fill="url(#aqf-gold)"/>
+    <!-- blue swoosh over both legs, tip pointing into the Q counter -->
+    <path d="M92 398 C160 314 256 266 358 261 C378 260 404 264 420 272 C322 296 214 342 152 392 C128 412 108 410 92 398 Z" fill="url(#aqf-swoosh)"/>
+  </g>
+</svg>

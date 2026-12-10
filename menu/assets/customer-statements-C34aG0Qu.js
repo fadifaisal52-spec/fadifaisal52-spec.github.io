@@ -1,1 +1,0 @@
-import e from"./CustomerStatements-uHSvEBru.js";var t=e;export{t as component};

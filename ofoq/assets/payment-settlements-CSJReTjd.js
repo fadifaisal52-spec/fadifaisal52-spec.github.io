@@ -1,0 +1,1 @@
+import{t as e}from"./PaymentSettlements-DQ0xenYp.js";var t=e;export{t as component};

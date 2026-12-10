@@ -1,0 +1,1 @@
+import{t as e}from"./PaymentScheduling-CZf86Meo.js";var t=e;export{t as component};
