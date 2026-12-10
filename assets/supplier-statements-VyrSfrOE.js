@@ -1,0 +1,1 @@
+import e from"./SupplierStatements-D_Hwi2pL.js";var t=e;export{t as component};

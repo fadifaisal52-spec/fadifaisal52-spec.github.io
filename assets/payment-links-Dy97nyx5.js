@@ -1,1 +1,0 @@
-import{t as e}from"./PaymentLinks-CS1vc8Jm.js";var t=e;export{t as component};
