@@ -1,0 +1,1 @@
+import{t as e}from"./menu-1EUeBOM-.js";var t=e;export{t as component};

@@ -1,0 +1,1 @@
+import{t as e}from"./PaymentScheduling-B-ZRIk_m.js";var t=e;export{t as component};
