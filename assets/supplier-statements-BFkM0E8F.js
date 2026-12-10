@@ -1,0 +1,1 @@
+import e from"./SupplierStatements-vRKr-iFT.js";var t=e;export{t as component};

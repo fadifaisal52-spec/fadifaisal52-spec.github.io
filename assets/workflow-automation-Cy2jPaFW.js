@@ -1,0 +1,1 @@
+import{t as e}from"./WorkflowAutomation-Ca2Lo_YA.js";var t=e;export{t as component};

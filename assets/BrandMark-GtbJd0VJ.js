@@ -1,1 +1,0 @@
-import{Zt as e}from"./index-HGhirnhY.js";var t=e();function n({size:e=40,className:n,decorative:r=!1,label:i=`نظام أفق · OFOQ SYSTEM`,variant:a=`mark`}){let o=a===`lockup`;return(0,t.jsx)(`img`,{src:`/brand/${o?`aq-logo-full.png`:`aq-tile.png`}`,width:o?Math.round(e*1.172):e,height:e,className:n,alt:r?``:i,"aria-hidden":r||void 0,draggable:!1,decoding:`async`})}export{n as t};

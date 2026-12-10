@@ -1,0 +1,1 @@
+import{t as e}from"./PaymentScheduling-BU0hHTAn.js";var t=e;export{t as component};
