@@ -1,1 +1,0 @@
-import e from"./SupplierStatements-DK-PPim4.js";var t=e;export{t as component};

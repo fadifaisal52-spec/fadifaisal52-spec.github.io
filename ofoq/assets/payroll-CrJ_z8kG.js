@@ -1,1 +1,0 @@
-import e from"./Payroll-D2TLQNPw.js";var t=e;export{t as component};

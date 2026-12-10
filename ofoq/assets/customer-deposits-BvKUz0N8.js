@@ -1,0 +1,1 @@
+import e from"./CustomerDeposits-kq_V8PHC.js";var t=e;export{t as component};

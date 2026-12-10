@@ -1,1 +1,0 @@
-import e from"./CustomerStatements-BQLJ8erZ.js";var t=e;export{t as component};
