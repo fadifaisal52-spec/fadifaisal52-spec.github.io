@@ -1,1 +1,0 @@
-import e from"./ConsolidatedStatements-DDS60yN3.js";var t=e;export{t as component};

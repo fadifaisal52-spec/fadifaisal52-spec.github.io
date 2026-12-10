@@ -1,1 +1,0 @@
-import{t as e}from"./PaymentScheduling-B_t_MFCQ.js";var t=e;export{t as component};

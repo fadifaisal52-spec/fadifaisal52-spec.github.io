@@ -1,0 +1,1 @@
+import e from"./SupplierStatements-CVOe--7j.js";var t=e;export{t as component};

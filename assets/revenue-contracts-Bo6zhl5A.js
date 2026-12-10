@@ -1,0 +1,1 @@
+import{t as e}from"./RevenueContracts-CHdCSovM.js";var t=e;export{t as component};

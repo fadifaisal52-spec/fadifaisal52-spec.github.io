@@ -1,1 +1,0 @@
-import e from"./IncomeStatement-CPWLZy-3.js";var t=e;export{t as component};

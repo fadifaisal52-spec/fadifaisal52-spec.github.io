@@ -1,1 +1,0 @@
-import{t as e}from"./Budgets-B93Rudy9.js";var t=e;export{t as component};
